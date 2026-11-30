@@ -2,3 +2,5 @@ services:
   simple-web-service-ilkka:
     image: devopsdockeruh/simple-web-service
     build: .
+    volumes:
+      - ./log.txt:/usr/src/app/text.log

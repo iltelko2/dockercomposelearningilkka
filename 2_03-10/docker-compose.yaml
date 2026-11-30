@@ -6,6 +6,9 @@ services:
     environment:
       - PORT=8080
       - REQUEST_ORIGIN=http://localhost:5001
+      - REDIS_HOST=redis
+    depends_on:
+      - redis
     restart: unless-stopped
 
   frontend:
@@ -16,4 +19,8 @@ services:
       - API_URL=http://localhost:8080
     depends_on:
       - backend
+    restart: unless-stopped
+
+  redis:
+    image: redis:alpine
     restart: unless-stopped

@@ -1,0 +1,4 @@
+services:
+  simple-web-service-ilkka:
+    image: devopsdockeruh/simple-web-service
+    build: .

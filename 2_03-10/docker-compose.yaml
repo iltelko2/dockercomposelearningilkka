@@ -36,4 +36,6 @@ services:
       - POSTGRES_USER=postgres
       - POSTGRES_PASSWORD=postgres
       - POSTGRES_DB=messages
+    volumes:
+      - ./database:/var/lib/postgresql
     restart: unless-stopped
